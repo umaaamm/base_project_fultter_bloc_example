@@ -1,3 +1,4 @@
+import 'package:base_flutter/core/router/app_router.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../bloc/counter_bloc.dart';
@@ -24,6 +25,14 @@ class CounterPage extends StatelessWidget {
       floatingActionButton: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
+          FloatingActionButton(
+            heroTag: 'Home',
+            onPressed: () => {
+              Navigator.pushNamed(context, AppRouter.home)
+            },
+            child: const Icon(Icons.home),
+          ),
+          const SizedBox(height: 12),
           FloatingActionButton(
             heroTag: 'inc',
             onPressed: () =>

@@ -51,6 +51,7 @@ dev_dependencies:
   equatable: ^2.0.5
   # DI
   get_it: ^7.7.0
+  dio: ^5.9.0
 
   # (Optional) persist state with HydratedBloc
   # hydrated_bloc: ^10.0.0

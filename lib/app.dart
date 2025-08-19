@@ -1,3 +1,5 @@
+import 'package:base_flutter/features/home/domain/repositories/home_repository.dart';
+import 'package:base_flutter/features/home/presentation/bloc/home_bloc.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
@@ -16,6 +18,9 @@ class MyApp extends StatelessWidget {
       providers: [
         BlocProvider(
           create: (_) => CounterBloc(sl<CounterRepository>()),
+        ),
+        BlocProvider(
+          create: (_) => HomeBloc(repository: sl<HomeRepository>()),
         ),
       ],
       child: MaterialApp(
